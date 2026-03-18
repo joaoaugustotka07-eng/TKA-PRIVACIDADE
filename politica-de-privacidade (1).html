@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — TKA ERP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FAFAF8;
+      --surface: #FFFFFF;
+      --text: #1A1A1A;
+      --text-secondary: #5A5A5A;
+      --accent: #0B3D2E;
+      --accent-light: #E8F0EC;
+      --border: #E5E5E0;
+      --shadow: 0 1px 3px rgba(0,0,0,0.04), 0 4px 12px rgba(0,0,0,0.03);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 3rem 1.5rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: 
+        radial-gradient(ellipse at 20% 50%, rgba(255,255,255,0.06) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(255,255,255,0.04) 0%, transparent 50%);
+    }
+
+    .header-content {
+      position: relative;
+      z-index: 1;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.25rem;
+    }
+
+    .logo span {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      font-size: 0.85rem;
+      opacity: 0.7;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      display: block;
+      margin-top: 0.15rem;
+    }
+
+    header h1 {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 600;
+      margin-top: 1.75rem;
+      letter-spacing: -0.01em;
+    }
+
+    header p {
+      font-size: 0.9rem;
+      opacity: 0.75;
+      margin-top: 0.5rem;
+    }
+
+    main {
+      max-width: 720px;
+      margin: -1.5rem auto 4rem;
+      padding: 0 1.5rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem 2.25rem;
+      box-shadow: var(--shadow);
+    }
+
+    .section {
+      margin-bottom: 2.25rem;
+      padding-bottom: 2.25rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .section-number {
+      display: inline-block;
+      background: var(--accent-light);
+      color: var(--accent);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 100px;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+    }
+
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+
+    p, li {
+      font-size: 0.925rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    p + p { margin-top: 0.75rem; }
+
+    ul {
+      list-style: none;
+      margin-top: 0.75rem;
+      padding-left: 0;
+    }
+
+    ul li {
+      position: relative;
+      padding-left: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    ul li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 0.65rem;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent);
+      opacity: 0.5;
+    }
+
+    .highlight-box {
+      background: var(--accent-light);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 1rem 1.25rem;
+      margin-top: 1rem;
+    }
+
+    .highlight-box p {
+      color: var(--accent);
+      font-weight: 500;
+      font-size: 0.875rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem 3rem;
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+      opacity: 0.7;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 2rem 1.25rem 3rem; }
+      .card { padding: 1.75rem 1.25rem; }
+      main { padding: 0 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="header-content">
+    <div class="logo">TKA <span>ERP</span></div>
+    <h1>Política de Privacidade</h1>
+    <p>Última atualização: 18 de março de 2026</p>
+  </div>
+</header>
+
+<main>
+  <div class="card">
+
+    <div class="section">
+      <span class="section-number">Seção 01</span>
+      <h2>Introdução</h2>
+      <p>A TKA ERP ("nós", "nosso" ou "empresa") valoriza a privacidade e a proteção dos dados pessoais de seus usuários. Esta Política de Privacidade descreve como coletamos, usamos, armazenamos e protegemos as informações pessoais quando você utiliza nosso sistema de gestão empresarial (ERP) e serviços relacionados, incluindo integrações com plataformas de terceiros como o Meta (Facebook).</p>
+      <p>Ao utilizar o TKA ERP, você concorda com as práticas descritas nesta política, em conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018) e demais legislações aplicáveis.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 02</span>
+      <h2>Dados que Coletamos</h2>
+      <p>Podemos coletar as seguintes categorias de informações:</p>
+      <ul>
+        <li><strong>Dados de identificação:</strong> nome completo, CPF/CNPJ, e-mail, telefone e endereço.</li>
+        <li><strong>Dados de acesso:</strong> credenciais de login, endereço IP, tipo de navegador, sistema operacional e dados de sessão.</li>
+        <li><strong>Dados de uso:</strong> registros de atividades dentro do sistema, logs de operações e preferências do usuário.</li>
+        <li><strong>Dados empresariais:</strong> informações financeiras, fiscais, de estoque, vendas e operações inseridas no sistema pelo usuário.</li>
+        <li><strong>Dados de integrações:</strong> informações obtidas por meio de APIs de terceiros (ex.: Meta/Facebook), conforme autorizadas pelo usuário.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 03</span>
+      <h2>Como Utilizamos os Dados</h2>
+      <p>Os dados coletados são utilizados para as seguintes finalidades:</p>
+      <ul>
+        <li>Fornecer, manter e aprimorar os serviços do TKA ERP.</li>
+        <li>Autenticar usuários e garantir a segurança das contas.</li>
+        <li>Processar transações e operações empresariais solicitadas pelo usuário.</li>
+        <li>Integrar com serviços de terceiros (como o Meta/Facebook) mediante autorização.</li>
+        <li>Enviar comunicações relacionadas ao serviço, incluindo atualizações e notificações.</li>
+        <li>Cumprir obrigações legais e regulatórias.</li>
+        <li>Análise interna para melhoria contínua da plataforma.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 04</span>
+      <h2>Compartilhamento de Dados</h2>
+      <p>Não vendemos, alugamos ou comercializamos seus dados pessoais. O compartilhamento de dados ocorre apenas nas seguintes situações:</p>
+      <ul>
+        <li><strong>Prestadores de serviço:</strong> empresas parceiras que auxiliam na operação do sistema (hospedagem, infraestrutura, suporte técnico), sob contratos de confidencialidade.</li>
+        <li><strong>Integrações autorizadas:</strong> plataformas como Meta/Facebook, quando o usuário autoriza explicitamente a conexão.</li>
+        <li><strong>Obrigações legais:</strong> quando exigido por lei, regulamentação ou ordem judicial.</li>
+        <li><strong>Proteção de direitos:</strong> para proteger a segurança, os direitos ou a propriedade da TKA ERP e de seus usuários.</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 05</span>
+      <h2>Integração com o Meta (Facebook)</h2>
+      <p>Ao conectar sua conta do TKA ERP a serviços do Meta (Facebook, Instagram, WhatsApp Business), podemos acessar dados conforme as permissões concedidas por você, incluindo informações de perfil, páginas gerenciadas, mensagens e dados de campanhas publicitárias.</p>
+      <p>Esses dados são utilizados exclusivamente para as funcionalidades do TKA ERP relacionadas à integração e não são compartilhados com terceiros não autorizados. Você pode revogar essas permissões a qualquer momento por meio das configurações do Meta ou diretamente no TKA ERP.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 06</span>
+      <h2>Armazenamento e Segurança</h2>
+      <p>Adotamos medidas técnicas e organizacionais adequadas para proteger seus dados contra acesso não autorizado, destruição, perda, alteração ou vazamento, incluindo:</p>
+      <ul>
+        <li>Criptografia de dados em trânsito e em repouso.</li>
+        <li>Controle de acesso baseado em perfis e permissões.</li>
+        <li>Monitoramento contínuo de segurança e auditorias periódicas.</li>
+        <li>Backups regulares e planos de recuperação de desastres.</li>
+      </ul>
+      <p>Os dados são armazenados em servidores seguros pelo período necessário ao cumprimento das finalidades descritas nesta política ou conforme exigido por lei.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 07</span>
+      <h2>Seus Direitos (LGPD)</h2>
+      <p>Em conformidade com a LGPD, você tem os seguintes direitos sobre seus dados pessoais:</p>
+      <ul>
+        <li>Confirmação da existência de tratamento de dados.</li>
+        <li>Acesso aos dados pessoais coletados.</li>
+        <li>Correção de dados incompletos, inexatos ou desatualizados.</li>
+        <li>Anonimização, bloqueio ou eliminação de dados desnecessários ou em excesso.</li>
+        <li>Portabilidade dos dados a outro fornecedor de serviço.</li>
+        <li>Eliminação dos dados tratados com consentimento.</li>
+        <li>Revogação do consentimento a qualquer momento.</li>
+      </ul>
+      <p>Para exercer qualquer um desses direitos, entre em contato conosco pelos canais indicados ao final desta política.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 08</span>
+      <h2>Cookies e Tecnologias de Rastreamento</h2>
+      <p>O TKA ERP pode utilizar cookies e tecnologias semelhantes para melhorar a experiência do usuário, manter sessões ativas e realizar análises de uso. Você pode gerenciar as preferências de cookies por meio das configurações do seu navegador.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 09</span>
+      <h2>Alterações nesta Política</h2>
+      <p>Reservamo-nos o direito de atualizar esta Política de Privacidade periodicamente. Quaisquer alterações significativas serão comunicadas por meio do sistema ou por e-mail. Recomendamos que você revise esta página regularmente para se manter informado sobre nossas práticas de privacidade.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 10</span>
+      <h2>Exclusão de Dados</h2>
+      <p>Você tem o direito de solicitar a exclusão completa dos seus dados pessoais armazenados no TKA ERP a qualquer momento. Para solicitar a exclusão, entre em contato conosco pelos canais abaixo. O processamento será realizado em até 15 dias úteis, ressalvadas obrigações legais de retenção.</p>
+    </div>
+
+    <div class="section">
+      <span class="section-number">Seção 11</span>
+      <h2>Contato</h2>
+      <p>Em caso de dúvidas, solicitações ou reclamações sobre esta Política de Privacidade ou sobre o tratamento dos seus dados pessoais, entre em contato conosco:</p>
+      <div class="highlight-box">
+        <p><strong>TKA ERP</strong><br>
+        E-mail: privacidade@tkaerp.com.br<br>
+        Responsável pela Proteção de Dados (DPO): [Nome do responsável]</p>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 TKA ERP — Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
